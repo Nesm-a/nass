@@ -16,6 +16,8 @@ rather say that plainly. Issues and pull requests are welcome.
 
 ## Install
 
+Requires Python 3.9 or newer.
+
 ```bash
 pip install -e .
 ```
