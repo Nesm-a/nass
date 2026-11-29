@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nass-arabic"
+version = "0.1.0"
+description = "Arabic text normalization, tokenization and light NLP helpers (MSA + Egyptian)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Nesma Hesham" }]
+keywords = ["arabic", "nlp", "normalization", "tokenizer", "egyptian-arabic"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Arabic",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Repository = "https://github.com/Nesm-a/nass"
+
+[project.scripts]
+nass = "nass.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
