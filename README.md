@@ -94,7 +94,6 @@ pip install -e . pytest
 pytest -q
 ```
 
-Tests run on GitHub Actions for Python 3.9-3.12.
 
 ## License
 
